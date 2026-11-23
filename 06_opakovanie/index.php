@@ -18,14 +18,14 @@
     $i=50;
     echo "Výsledok: ";
     while($i >= -20){
-        echo $i . ",";
+        echo $i . ", ";
         $i=$i-0.5;
     }
 
-    echo "<br>";
+    echo "<br>" . "<br>";
 
     $pole = array(4, 23, 56, 23, 5, 66, 12, 2);
-    $Sparnych =0;
+    $Sparnych = 0;
     $Sneparnych = 0;
 
     foreach($pole as $cislo){
@@ -38,10 +38,18 @@
     echo "Súčet párnych čísel: " . $Sparnych . "<br>";
     echo "Súčet nepárnych čísel: " . $Sneparnych . "<br>";
 
-    echo "<br>";
+    echo "<br>" . "<br>";
 
-    
+    $cisla = [];
+    for($i = 0; $i < 10; $i++){
+        $cisla[] = rand(0, 1);
 
+        if($i == 0){
+            echo "<span style='color:red;'>*</span>" . ", ";
+        }else{
+            echo "<span style='color:green;'>*</span>" . ", ";
+        }
+    }
     ?>
 </body>
 </html>
