@@ -16,10 +16,32 @@
     */
 
     $i=50;
+    echo "Výsledok: ";
     while($i >= -20){
-        echo $i . "," . "<br>";
+        echo $i . ",";
         $i=$i-0.5;
     }
+
+    echo "<br>";
+
+    $pole = array(4, 23, 56, 23, 5, 66, 12, 2);
+    $Sparnych =0;
+    $Sneparnych = 0;
+
+    foreach($pole as $cislo){
+        if($cislo % 2 == 0){
+            $Sparnych += $cislo;
+        }else{
+            $Sneparnych += $cislo;
+        }
+    }
+    echo "Súčet párnych čísel: " . $Sparnych . "<br>";
+    echo "Súčet nepárnych čísel: " . $Sneparnych . "<br>";
+
+    echo "<br>";
+
+    
+
     ?>
 </body>
 </html>
