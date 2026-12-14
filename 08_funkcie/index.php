@@ -22,32 +22,16 @@
     function vykresliStromcek($vyska) {
         // Vypíše trojuholníkovú korunu stromčeka.
         for ($i = 1; $i <= $vyska; $i++) {
-            $medzery = $vyska - $i;
-            if ($i == 1) {
-                // Len špička sa posunie o jedno miesto doprava.
-                $medzery++;
-            }
-
-            for ($j = 1; $j <= $medzery; $j++) {
-                echo "&nbsp;";
-            }
-            for ($k = 1; $k <= (2 * $i - 1); $k++) {
-                echo "*";
-            }
+            $medzery = $vyska - $i + ($i == 1 ? 1 : 0);
+            echo str_repeat("&nbsp;", $medzery);
+            echo str_repeat("*", 2 * $i - 1);
             echo "<br>";
         }
 
         // Kmeň zarovnáme pod stred koruny stromčeka.
-        $sirkaKmene = 3;
-        $medzeraPredKmenom = 5;
-
-        for ($riadok = 1; $riadok <= 2; $riadok++) {
-            for ($j = 1; $j <= $medzeraPredKmenom; $j++) {
-                echo "&nbsp;";
-            }
-            for ($k = 1; $k <= $sirkaKmene; $k++) {
-                echo "*";
-            }
+        for ($i = 1; $i <= 2; $i++) {
+            echo str_repeat("&nbsp;", 5);
+            echo "***";
             echo "<br>";
         }
     }
